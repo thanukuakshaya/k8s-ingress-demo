@@ -1,0 +1,17 @@
+apiVersion: traefik.containo.us/v1alpha1
+kind: Middleware
+metadata:
+  name: strip-app1
+spec:
+  stripPrefix:
+    prefixes:
+      - /app1
+---
+apiVersion: traefik.containo.us/v1alpha1
+kind: Middleware
+metadata:
+  name: strip-app2
+spec:
+  stripPrefix:
+    prefixes:
+      - /app2
